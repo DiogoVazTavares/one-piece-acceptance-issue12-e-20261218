@@ -8,3 +8,5 @@ cost 2700. The baseline intentionally misses the multiple-unit discount case.
 See the source repository's `acceptance/README.md` for setup, fixture identifiers,
 reset instructions and expected trial outcomes. `fixture-map.json` identifies
 GitHub issues after publication.
+
+SYNTHETIC-A is a synthetic SKU used only for acceptance trials.
