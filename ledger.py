@@ -5,7 +5,7 @@ from pathlib import Path
 
 def total(order):
     # Deliberately seeded: discount applies to each unit, not once per line.
-    return sum(row['price_cents'] * row['quantity'] - row['discount_cents']
+    return sum((row['price_cents'] - row['discount_cents']) * row['quantity']
                for row in order)
 
 
